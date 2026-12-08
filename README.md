@@ -1,6 +1,6 @@
-<h1 align="center">Bonjour & Bienvenue sur mon portail GitHub 👋</h1>
-<h3 align="center">Je suis Aymeric, étudiant en Mastère Ingénierie du Logiciel (Bac+5)</h3>
-<h5 align="center">Développement Fullstack · IA appliquée · DevOps · Data engineering</h5>
+<h1 align="center">Bonjour & Bienvenue sur mon portail GitHub 👋 <br/> Je suis Aymeric YAPI, étudiant en génie logiciel (Bac+5)</h1>
+<!--<h3 align="center">Je suis Aymeric, étudiant en Ingénierie du Logiciel (Bac+5)</h3>-->
+<h6 align="center">Développement FullStack • IA générative • DevOps • Ingénierie des données • Intégration de progiciels métiers</h6>
  
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Y0AZ&label=Vues%20du%20profil&color=0e75b6&style=flat" alt="profile views" />
@@ -38,21 +38,6 @@ Côté front : j'apprends **Angular** (avec TypeScript) pour compléter ce socle
  
 ---
  
-### 🤖 Python & IA appliquée
-<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker" height="40" />
-
-J'utilise **FastAPI** pour les projets qui intègrent de l'IA : il me sert à exposer des modèles et des LLM derrière une API typée, documentée et testée.
- 
-- **Ce sur quoi je me développe** :
-  - **LLM** via API (OpenAI, Mistral, Anthropic) et en local avec **Ollama**
-  - **RAG** : découpage de documents, embeddings, recherche vectorielle avec **pgvector** (PostgreSQL)
-  - Orchestration avec **LangChain / LlamaIndex**, **agents** et **tool calling**
-  - Réponses en **streaming**, **évaluation** de la qualité des réponses, maîtrise des coûts et de la latence
- 
-Prochaine étape : un projet complet qui intègre un LLM avec du RAG derrière une API FastAPI, testé et déployé.
-
----
- 
 ### ⚙️ DevOps & qualité logicielle
 <img src="https://skillicons.dev/icons?i=git,github,docker,githubactions,vercel,bash" height="40" />&nbsp;
 <img src="https://cdn.simpleicons.org/render/black/white" alt="Render" title="Render" height="40" />
@@ -85,6 +70,21 @@ Prochaine étape : un projet complet qui intègre un LLM avec du RAG derrière u
 | Qualité de code | SonarQube |
  
 ---
+
+### 🤖 Python & IA appliquée
+<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker" height="40" />
+
+J'utilise **FastAPI** pour les projets qui intègrent de l'IA : il me sert à exposer des modèles et des LLM derrière une API typée, documentée et testée.
+ 
+- **Ce sur quoi je me développe** :
+  - **LLM** via API (OpenAI, Mistral, Anthropic) et en local avec **Ollama**
+  - **RAG** : découpage de documents, embeddings, recherche vectorielle avec **pgvector** (PostgreSQL)
+  - Orchestration avec **LangChain / LlamaIndex**, **agents** et **tool calling**
+  - Réponses en **streaming**, **évaluation** de la qualité des réponses, maîtrise des coûts et de la latence
+ 
+Prochaine étape : un projet complet qui intègre un LLM avec du RAG derrière une API FastAPI, testé et déployé.
+
+---
  
 ### 📊 Data engineering
  
@@ -108,12 +108,12 @@ Le volet data de ma formation me confère une bonne base du domaine : je sais co
 
 ### 💼 Expérience
  
-#### Développement JAVA & Intégration PLM : stage chez Extern-ISC (2025)
+#### Développement JAVA & Intégration PLM : poste chez Extern-ISC (2025)
  
 Customisation du progiciel PLM (Product Lifecycle Management) **PTC Windchill** , de l'analyse du besoin client jusqu'à la livraison documentée.
  
 - **Missions** : analyse du besoin client · développement d'outils en Java · tests · génération des exécutables `.jar` · packaging · rédaction de la documentation (guide d'utilisation, dossier d'architecture)
-- **Réalisation clé** : développement de **6 admin tools** pour Windchill
+- **Réalisation clé** : développement de **6 admin tools** pour PTC Windchill & contribution au développement du framework VATF
 - **Environnement technique** :
   - **PLM** : Windchill, PDMLink, MPMLink, ProjectLink
   - **Développement** : Java, JEE, Eclipse
@@ -124,7 +124,7 @@ Customisation du progiciel PLM (Product Lifecycle Management) **PTC Windchill** 
  
 ### 🎓 Formation
  
-- **Mastère Expert en Informatique et Systèmes d'Information**, filière Ingénierie du Logiciel à l'EPSI (en cours)
+- **Mastère Expert en Informatique et Systèmes d'Information**, filière Ingénierie du Logiciel à l'EPSI [RNCP : 42317] (en cours)
 - **Licence en Informatique, parcours MIASHS** (Mathématiques & Informatique Appliquées aux Sciences Humaines & Sociales) en 2025
 ---
  

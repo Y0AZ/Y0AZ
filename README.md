@@ -6,7 +6,9 @@
   <img src="https://komarev.com/ghpvc/?username=Y0AZ&label=Vues%20du%20profil&color=0e75b6&style=flat" alt="profile views" />
 </p>
 
->Développeur applicatif, je contribue aux différentes étapes du cycle de vie logiciel (SDLC), de la conception au déploiement, en passant par le développement et les tests. Je m’appuie sur les pratiques DevOps pour produire des livrables fiables et reproductibles. Également formé en ingénierie des données, j’approfondis actuellement l’intégration de l’IA dans les applications via des API de LLM.
+>Développeur applicatif, j’interviens sur tout le cycle logiciel, de la conception au déploiement.
+J’applique les pratiques DevOps pour produire des livrables fiables et reproductibles.
+Formé à l'ingénierie des données, j’approfondis l’intégration de l’IA via des API de LLM.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge" alt="Java" />

@@ -6,7 +6,15 @@
   <img src="https://komarev.com/ghpvc/?username=Y0AZ&label=Vues%20du%20profil&color=0e75b6&style=flat" alt="profile views" />
 </p>
 
->J'interviens sur l'ensemble du cycle de développement (SDLC), j'applique les bonnes pratiques DevOps pour produire des livrables fiables et reproductibles et ayant un bon socle en data engineering de par ma formation, j'oriente aujourd'hui mon apprentissage vers l'intégration de l'IA dans les logiciels, pour compléter mon profil de développeur applicatif.
+>Développeur applicatif, je contribue aux différentes étapes du cycle de vie logiciel (SDLC), de la conception au déploiement, en passant par le développement et les tests. Je m’appuie sur les pratiques DevOps pour produire des livrables fiables et reproductibles. Également formé en ingénierie des données, j’approfondis actuellement l’intégration de l’IA dans les applications via des API de LLM.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge" alt="Bash" />
+</p>
  
 ---
  
@@ -16,10 +24,6 @@
 - Rythme : **2 semaines en entreprise** et **1 semaine à l'école**
 - Mobilité : **Île-de-France** et **Haute-Garonne**
 - Disponibilité : **immédiate**
-- Postes visés :
-  - **Développeur Fullstack & IA appliquée**
-  - **Ingénieur DevOps**
-  - **Intégrateur PLM / ERP / CRM**
 
 ---
  

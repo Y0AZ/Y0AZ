@@ -6,16 +6,15 @@
   <img src="https://komarev.com/ghpvc/?username=Y0AZ&label=Vues%20du%20profil&color=0e75b6&style=flat" alt="profile views" />
 </p>
 
->Développeur applicatif, j’interviens sur tout le cycle logiciel, de la conception au déploiement.
-J’applique les pratiques DevOps pour produire des livrables fiables et reproductibles.
-Formé à l'ingénierie des données, j’approfondis l’intégration de l’IA via des API de LLM.
+>Développeur applicatif, j’interviens de la conception au déploiement et m’appuie sur les pratiques DevOps pour livrer des solutions fiables et reproductibles. Également formé à l’ingénierie des données, j’approfondis l’intégration d'IA via API de LLM.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge" alt="Java" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-EA2D2E?style=for-the-badge" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&amp;logo=go&amp;logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&amp;logo=gnubash&amp;logoColor=white" alt="Bash" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge" alt="Bash" />
 </p>
  
 ---

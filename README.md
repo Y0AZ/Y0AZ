@@ -26,10 +26,10 @@
 ---
 ### 🗂️ Ma stack technique
 
-#### 🔴 Java Spring Boot : Applications métiers
+#### 🔴 Java Spring Boot : Applications métier
 <img src="https://skillicons.dev/icons?i=java,spring,postgres,maven,angular,ts" height="40" />
 
-→ **Pour quoi** : les applications métier et les SI d'entreprise, quand il faut de la robustesse, un typage strict et une architecture en couches.<br/>
+→ **Pour quoi** : les applications métier et les SI d'entreprise, quand il faut de la robustesse et une architecture en couches.<br/>
 → **Avec quoi** : Spring Boot, l'ORM JPA-Hibernate et Maven côté back ; Angular et Angular Material pour les interfaces.
 
 #### 🔵 MERN : MongoDB · Express · React · Node.js
@@ -47,12 +47,10 @@
 
 ---
 ### ⚙️ DevOps & qualité logicielle
-<img src="https://skillicons.dev/icons?i=git,github,docker,githubactions,bash,vercel" height="40" />&nbsp;
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,bash,go,cloudflare,vercel" height="40" />&nbsp;
 <img src="https://cdn.simpleicons.org/render/black/white" alt="Render" title="Render" height="40" />
 
-→ Chaque projet est conteneurisé, testé et déployé automatiquement.
-
-- **CI/CD & déploiement** : Docker / Compose, GitHub Actions (build et tests automatisés), Vercel pour le front, Render pour les API
+- **CI/CD & déploiement** : Docker, GitHub Actions (build et tests automatisés), Vercel, Render et cloudflare pour le déploiement
 - **Tests** : JUnit 5 + Mockito, Pytest, Vitest, Testcontainers, Playwright, Bruno, OpenAPI, SonarQube
 - **En apprentissage** : Terraform, Ansible, Kubernetes, AWS, Prometheus, Grafana, et Go pour des outils CLI
    

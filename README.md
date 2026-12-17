@@ -22,29 +22,39 @@
 - Un **contrat d'apprentissage en alternance** ou **stage alterné**
 - Rythme : **2 semaines en entreprise** & **1 semaine à l'école**
 - Mobilité : **Île-de-France** & **Haute-Garonne** → **disponible immédiatement**
-  
+
 ---
-#### 🔴 PSAJ : PostgreSQL · Spring Boot · Angular · Java
-<img src="https://skillicons.dev/icons?i=postgres,spring,angular,java,maven,ts" height="40" />&nbsp; <br/>
-- Spring Boot, JPA-Hibernate et Maven côté back. J'approfondis Angular avec Angular Material côté front.
+### 🗂️ Ma stack technique
+
+#### 🔴 Java Spring Boot : Applications métiers
+<img src="https://skillicons.dev/icons?i=java,spring,postgres,maven,angular,ts" height="40" />
+
+→ **Pour quoi** : les applications métier et les SI d'entreprise, quand il faut de la robustesse, un typage strict et une architecture en couches.<br/>
+→ **Avec quoi** : Spring Boot, l'ORM JPA-Hibernate et Maven côté back ; Angular et Angular Material pour les interfaces.
 
 #### 🔵 MERN : MongoDB · Express · React · Node.js
-<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,nextjs,ts" height="40" />&nbsp;<br/>
-- Un seul langage du front au back, avec l'ODM Mongoose, Next.js, Tailwind CSS et la bibliothèque UI Shadcn/UI.
- 
-#### 🟢 Data & IA
-<img src="https://skillicons.dev/icons?i=python,fastapi" height="40" />
+<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,nextjs,ts" height="40" />
 
-- **Ingénierie des données** : pipelines ETL de la collecte à la restitution ➜ SQL (PostgreSQL), Pandas, Jupyter, modélisation en schéma en étoile, tableaux de bord avec Power BI ou Tableau
-- **IA générative** : *(en montée en compétences)* LLM via API (OpenAI, Mistral, Anthropic) ou en local (Ollama, modèles Hugging Face), RAG avec pgvector et LangChain, exposé via FastAPI
+→ **Pour quoi** : les projets où la vitesse compte, avec un seul langage du front au back.<br/>
+→ **Avec quoi** : TypeScript, Next.js, l'ODM Mongoose, Tailwind CSS et shadcn/ui.
+
+#### 🟢 Python : Data, IA & automatisation
+<img src="https://skillicons.dev/icons?i=python,fastapi,postgres" height="40" />
+
+- **Data** : pipelines ETL de la collecte à la restitution (SQL, Pandas, Jupyter, schéma en étoile, Power BI / Tableau)
+- **IA générative** : LLM de Hugging Face exécutés avec Ollama, RAG avec pgvector et LangChain, exposé via une API FastAPI
+- **Automatisation** : scripts de traitement de fichiers, de collecte de données et de tâches répétitives
 
 ---
 ### ⚙️ DevOps & qualité logicielle
 <img src="https://skillicons.dev/icons?i=git,github,docker,githubactions,bash,vercel" height="40" />&nbsp;
 <img src="https://cdn.simpleicons.org/render/black/white" alt="Render" title="Render" height="40" />
-- **CI/CD & déploiement** : Docker / Compose, GitHub Actions (build et tests automatisés), Vercel, Render
-- **Tests & qualité** : JUnit 5 + Mockito, Pytest, Vitest, Testcontainers, Playwright, Bruno, OpenAPI, SonarQube
-- **En apprentissage** : Terraform, Ansible, Kubernetes, AWS, Prometheus, Grafana
+
+→ Chaque projet est conteneurisé, testé et déployé automatiquement.
+
+- **CI/CD & déploiement** : Docker / Compose, GitHub Actions (build et tests automatisés), Vercel pour le front, Render pour les API
+- **Tests** : JUnit 5 + Mockito, Pytest, Vitest, Testcontainers, Playwright, Bruno, OpenAPI, SonarQube
+- **En apprentissage** : Terraform, Ansible, Kubernetes, AWS, Prometheus, Grafana, et Go pour des outils CLI
    
 ---
 ### 💼 Expérience

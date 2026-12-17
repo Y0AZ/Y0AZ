@@ -68,6 +68,6 @@ Customisation du PLM **PTC Windchill**, de l'analyse du besoin à la livraison d
 ### 📫 Me contacter
 <p align="left">
   <a href="https://www.linkedin.com/in/aymeric-yapi"><img src="https://img.shields.io/badge/LinkedIn-aymeric--yapi-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI%2BPHBhdGggZD0iTTExNiAzSDEyYTguOTEgOC45MSAwIDAwLTkgOC44djEwNC40MmE4LjkxIDguOTEgMCAwMDkgOC43OGgxMDRhOC45MyA4LjkzIDAgMDA5LTguODFWMTEuNzdBOC45MyA4LjkzIDAgMDAxMTYgM3pNMzkuMTcgMTA3SDIxLjA2VjQ4LjczaDE4LjExem0tOS02Ni4yMWExMC41IDEwLjUgMCAxMTEwLjQ5LTEwLjUgMTAuNSAxMC41IDAgMDEtMTAuNTQgMTAuNDh6TTEwNyAxMDdIODguODlWNzguNjVjMC02Ljc1LS4xMi0xNS40NC05LjQxLTE1LjQ0cy0xMC44NyA3LjM2LTEwLjg3IDE1VjEwN0g1MC41M1Y0OC43M2gxNy4zNnY4aC4yNGMyLjQyLTQuNTggOC4zMi05LjQxIDE3LjEzLTkuNDFDMTAzLjYgNDcuMjggMTA3IDU5LjM1IDEwNyA3NXoiLz48L3N2Zz4%3D" alt="LinkedIn" /></a> <br/>
-  <a href="https://y0az.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-y0az.github.io-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a><br/>
+    <a href="https://portfolio-aymericyapi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-portfolio--aymericyapi.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a><br/>
   <a href="mailto:aymeric.yapiodje@gmail.com"><img src="https://img.shields.io/badge/Email-aymeric.yapiodje%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>

@@ -47,7 +47,7 @@
 
 ---
 ### ⚙️ DevOps & qualité logicielle
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,bash,go,cloudflare,vercel" height="40" />&nbsp;
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,selenium,bash,postman,go,cloudflare,vercel" height="40" />&nbsp;
 <img src="https://cdn.simpleicons.org/render/black/white" alt="Render" title="Render" height="40" />
 
 - **CI/CD & déploiement** : Docker, GitHub Actions (build et tests automatisés), Vercel, Render et cloudflare pour le déploiement
